@@ -12,4 +12,10 @@ Tag and Parameter | Usage | Description
 @return | description | Describes the return value.
 @Deprecated | description | Describes an outdated method.
 
+```C
+int main(int a, int b) {
+test;
+}
+```
+
 
